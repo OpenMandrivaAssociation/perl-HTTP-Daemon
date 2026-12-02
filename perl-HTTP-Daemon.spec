@@ -6,7 +6,7 @@ Version:	6.17
 Release:	1
 License:	GPLv2+ or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{modname}
+Url:		https://metacpan.org/dist/HTTP-Daemon
 Source0:	https://www.cpan.org/modules/by-module/HTTP/HTTP-Daemon-%{version}.tar.gz
 BuildArch:	noarch
 BuildRequires:	perl(HTTP::Date)
